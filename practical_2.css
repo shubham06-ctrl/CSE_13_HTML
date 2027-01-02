@@ -1,0 +1,142 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8eee9;
+    font-family: Georgia, serif;
+    padding: 30px;
+}
+
+/* Main Container */
+.menu-container {
+    max-width: 1100px;
+    margin: auto;
+    background-color: #dcebe5;
+    border: 8px solid white;
+    border-radius: 20px;
+    padding-bottom: 35px;
+    box-shadow: 0 4px 10px #999;
+}
+
+/* Heading */
+.heading {
+    background-color: #77717a;
+    color: white;
+    padding: 22px 30px;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 12px 12px 0 0;
+}
+
+/* Menu Title */
+h1 {
+    text-align: center;
+    color: #444;
+    font-size: 42px;
+    margin-top: 25px;
+}
+
+.underline {
+    width: 120px;
+    height: 4px;
+    background-color: #444;
+    margin: 12px auto 30px;
+}
+
+/* Food Items */
+.food-items {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 0 25px;
+}
+
+/* Food Card */
+.food-card {
+    width: 32%;
+    background-color: #e9f3f1;
+    border-radius: 18px;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 3px 8px #ccc;
+}
+
+/* Food Images */
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Food Name */
+.food-card h2 {
+    color: #444;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Price */
+.food-card h3 {
+    color: #444;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Description */
+.food-card p {
+    color: #666;
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+/* Order Button */
+.order-btn {
+    display: inline-block;
+    background-color: #b48778;
+    color: white;
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.order-btn:hover {
+    background-color: #956c5e;
+}
+
+/* Responsive Design */
+@media (max-width: 750px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .food-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-card {
+        width: 90%;
+    }
+
+    .heading {
+        font-size: 22px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .food-card img {
+        height: 180px;
+    }
+}
